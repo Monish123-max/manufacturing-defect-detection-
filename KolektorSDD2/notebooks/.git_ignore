@@ -1,0 +1,16 @@
+# Dataset images and masks
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tif
+*.tiff
+*.pyb
+
+# Model and temporary files
+*.h5
+*.keras
+__pycache__/
+*.pyc
+venv/
+.venv/
